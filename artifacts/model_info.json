@@ -1,0 +1,89 @@
+{
+  "feature_names": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "target_name": "diagnostic",
+  "best_model_name": "Decision Tree",
+  "best_accuracy": 0.7258064516129032,
+  "results": [
+    {
+      "model_name": "KNN",
+      "accuracy": 0.7096774193548387,
+      "classification_report": {
+        "Disk Hernia": {
+          "precision": 0.5384615384615384,
+          "recall": 0.5833333333333334,
+          "f1-score": 0.56,
+          "support": 12.0
+        },
+        "Normal": {
+          "precision": 0.5555555555555556,
+          "recall": 0.75,
+          "f1-score": 0.6382978723404256,
+          "support": 20.0
+        },
+        "Spondylolisthesis": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8461538461538461,
+          "support": 30.0
+        },
+        "accuracy": 0.7096774193548387,
+        "macro avg": {
+          "precision": 0.698005698005698,
+          "recall": 0.688888888888889,
+          "f1-score": 0.6814839061647572,
+          "support": 62.0
+        },
+        "weighted avg": {
+          "precision": 0.7673007995588641,
+          "recall": 0.7096774193548387,
+          "f1-score": 0.7237189166358694,
+          "support": 62.0
+        }
+      }
+    },
+    {
+      "model_name": "Decision Tree",
+      "accuracy": 0.7258064516129032,
+      "classification_report": {
+        "Disk Hernia": {
+          "precision": 0.4090909090909091,
+          "recall": 0.75,
+          "f1-score": 0.5294117647058824,
+          "support": 12.0
+        },
+        "Normal": {
+          "precision": 0.6666666666666666,
+          "recall": 0.4,
+          "f1-score": 0.5,
+          "support": 20.0
+        },
+        "Spondylolisthesis": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 30.0
+        },
+        "accuracy": 0.7258064516129032,
+        "macro avg": {
+          "precision": 0.6919191919191919,
+          "recall": 0.6944444444444443,
+          "f1-score": 0.664976335361731,
+          "support": 62.0
+        },
+        "weighted avg": {
+          "precision": 0.7781036168132942,
+          "recall": 0.7258064516129032,
+          "f1-score": 0.7309428777072564,
+          "support": 62.0
+        }
+      }
+    }
+  ]
+}
